@@ -68,11 +68,11 @@ function checkReminders() {
 
     let message = "";
     if (diffInMinutes == 30) {
-      message = `🔔 *30 Minute Warning*`;
+      message = `*30 Minute Warning*`;
     } else if (diffInMinutes === 5) {
-      message = `⚠️ *5 Minute Warning*`;
+      message = `*5 Minute Warning*`;
     } else if (diffInMinutes === 0) {
-      message = `🚀 *On Time*: task is starting now!`;
+      message = `*On Time*: task is starting now!`;
     }
    if (message !== "") {
   sendWebhookNotification(WEB_HOOK_URL, task, message); 
